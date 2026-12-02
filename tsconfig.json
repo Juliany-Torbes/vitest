@@ -1,0 +1,11 @@
+{
+  // As regras do TypeScript para este projeto.
+  // O @vue/tsconfig traz as regras recomendadas pelo time do Vue.
+  "extends": "@vue/tsconfig/tsconfig.dom.json",
+  "compilerOptions": {
+    // Os tipos do Vite (por exemplo, o import do style.css).
+    "types": ["vite/client"]
+  },
+  // Onde estão os arquivos do projeto.
+  "include": ["src/**/*.ts", "src/**/*.vue"]
+}
